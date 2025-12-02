@@ -1,0 +1,136 @@
+.footer {
+  background: #2c3e50;
+  color: #ecf0f1;
+  padding: 40px 20px 20px;
+  margin-top: 60px;
+  border-top: 3px solid #3498db;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #4a6572;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.logo-icon {
+  font-size: 40px;
+  background: #3498db;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-logo h3 {
+  margin: 0 0 5px 0;
+  font-size: 22px;
+  color: white;
+}
+
+.footer-tagline {
+  margin: 0;
+  color: #bdc3c7;
+  font-size: 14px;
+}
+
+.footer-description {
+  line-height: 1.6;
+  color: #bdc3c7;
+  font-size: 15px;
+  margin: 0;
+}
+
+.footer-section h4 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  color: white;
+  font-weight: 600;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links li {
+  margin: 0;
+}
+
+.footer-links a {
+  color: #bdc3c7;
+  text-decoration: none;
+  font-size: 15px;
+  display: block;
+}
+
+.footer-links a:hover {
+  color: #3498db;
+}
+
+.footer-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-contacts p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #bdc3c7;
+  font-size: 15px;
+}
+
+.footer-contacts span {
+  font-size: 18px;
+  width: 24px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 15px 15px;
+  }
+  
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .footer-logo {
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-contacts p {
+    justify-content: center;
+  }
+  
+  .footer-links {
+    align-items: center;
+  }
+}
